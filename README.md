@@ -2,6 +2,8 @@
 
 A comprehensive demonstration application showcasing React Redux state management and JSON Web Token (JWT) authentication concepts.
 
+**GitHub Repository**: [https://github.com/Kenneth-Shifa/COMP3123-LabEx10.git](https://github.com/Kenneth-Shifa/COMP3123-LabEx10.git)
+
 ## Table of Contents
 
 - [Overview](#overview)
@@ -367,53 +369,3 @@ Interactive component demonstrating all Redux concepts with:
 - Action dispatching via `useDispatch`
 - Store subscription example
 - Real-time state visualization
-
-## Learning Outcomes
-
-After exploring this application, you should understand:
-
-1. **Redux Architecture**: How Redux manages application state
-2. **State Management**: Centralized vs. local component state
-3. **Action-Dispatch-Reducer Pattern**: The unidirectional data flow
-4. **JWT Authentication**: Token-based authentication flow
-5. **Protected Routes**: Securing routes with authentication
-6. **Redux Toolkit**: Modern Redux development patterns
-
-## Data Flow
-
-```
-Component
-    ↓
-Dispatch Action
-    ↓
-Reducer Processes Action
-    ↓
-New State Created
-    ↓
-Store Updates
-    ↓
-Subscribers Notified
-    ↓
-Components Re-render
-```
-
-## Important Notes
-
-- This is a **demonstration application** for learning purposes
-- JWT tokens are simplified for demo (production should use proper signing)
-- Authentication is simulated (no real backend)
-- In production, use secure token storage methods
-- Always validate tokens on the server side
-
-## License
-
-This project is created for educational purposes.
-
-## Author
-
-Created as part of COMP3123 Week 10 - Self Directed Research and Innovation Exercises
-
----
-
-**Happy Learning!**
-
